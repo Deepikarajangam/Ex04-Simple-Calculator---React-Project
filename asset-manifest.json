@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Ex04-Simple-Calculator---React-Project/static/css/main.0ec88bd3.css",
+    "main.js": "/Ex04-Simple-Calculator---React-Project/static/js/main.705c063b.js",
+    "static/js/453.9c6c260f.chunk.js": "/Ex04-Simple-Calculator---React-Project/static/js/453.9c6c260f.chunk.js",
+    "index.html": "/Ex04-Simple-Calculator---React-Project/index.html",
+    "main.0ec88bd3.css.map": "/Ex04-Simple-Calculator---React-Project/static/css/main.0ec88bd3.css.map",
+    "main.705c063b.js.map": "/Ex04-Simple-Calculator---React-Project/static/js/main.705c063b.js.map",
+    "453.9c6c260f.chunk.js.map": "/Ex04-Simple-Calculator---React-Project/static/js/453.9c6c260f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0ec88bd3.css",
+    "static/js/main.705c063b.js"
+  ]
+}
